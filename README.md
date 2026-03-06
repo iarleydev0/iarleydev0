@@ -10,7 +10,7 @@
 ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝  
 ```
 
-*18 · fullstack & gamedev · building things that matter*
+*18 anos · fullstack & gamedev · construindo coisas que importam*
 
 </div>
 
@@ -18,9 +18,9 @@
 
 ```ts
 const iarley = {
-  age:    18,
-  focus:  ["FullStack Development", "Game Development"],
-  state:  "always shipping something new",
+  idade:  18,
+  foco:   ["Desenvolvimento FullStack", "Desenvolvimento de Jogos"],
+  estado: "sempre entregando algo novo",
 };
 ```
 
@@ -40,23 +40,23 @@ const iarley = {
 </div>
 
 ```
-  Languages    →   JavaScript   TypeScript   Bash
+  Linguagens   →   JavaScript   TypeScript   Bash
   Frontend     →   React   React Native   HTML   CSS
-  Currently    →   exploring game engines & interactive experiences
+  Atualmente   →   explorando engines e experiências interativas
 ```
 
 ---
 
-**what i build**
+**o que eu construo**
 
-→ web & mobile apps with React ecosystem  
-→ scripts & automation with Bash  
-→ games and interactive experiences  
-→ whatever seems interesting this week  
+→ apps web & mobile com o ecossistema React  
+→ scripts e automações com Bash  
+→ jogos e experiências interativas  
+→ o que parecer interessante essa semana  
 
 ---
 
-**find me**
+**me encontre**
 
 <a href="https://www.instagram.com/iarley.dev">
   <img src="https://skillicons.dev/icons?i=instagram" height="30" title="Instagram · @iarley.dev" />
@@ -72,6 +72,6 @@ const iarley = {
 
 <div align="center">
 
-*"code is craft."*
+*"código é artesanato."*
 
 </div>
